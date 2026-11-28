@@ -30,7 +30,7 @@
         <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#3b3b41] bg-[#111114] px-3 py-1.5 text-sm font-semibold text-[#d1d1d7]"><svg aria-hidden="true" class="size-4 shrink-0 text-[#a5b8ff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg> AI-powered voice typing for Windows</p>
         <h1 class="text-[clamp(4rem,11vw,9rem)] font-semibold leading-[0.9] tracking-[-0.085em] text-[#fafafa]">Just <span class="text-[#b8c6ff]">say it.</span></h1>
         <p class="mx-auto mt-7 max-w-[565px] text-lg leading-8 text-[#c5c5cd] sm:text-xl">Skip the typing. Speak naturally and Bolo Bhai turns your voice into text wherever you’re writing, from your browser to your desktop apps.</p>
-        <div id="get-started" class="mt-8 scroll-mt-6">
+        <div class="mt-8">
           <a href="https://github.com/AlexStiffler/bolo-bhai/fork" class="inline-flex min-h-14 items-center gap-3 rounded-full bg-[#b8c6ff] px-6 py-3.5 text-base font-bold text-[#141417] shadow-[0_10px_28px_#0007] transition hover:bg-[#ccd5ff] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ededf2]"><svg aria-hidden="true" class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7m-6 6v4"/><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/></svg>Fork on GitHub</a>
           <p class="mt-3 text-sm text-[#aaaab3]">Source code · Windows x64 · Python 3.12</p>
         </div>
@@ -69,6 +69,33 @@
           <li class="flex gap-4 pb-5"><span aria-hidden="true" class="mt-1 grid size-9 shrink-0 place-items-center rounded-xl bg-[#252b41] text-[#b8c6ff]"><svg aria-hidden="true" class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg></span><div><h3 class="text-lg font-bold">Set up Bolo Bhai from source</h3><p class="mt-1 leading-6 text-[#b4b4bd]">Fork the repository and clone your copy, or get the source ZIP. Follow the README to install dependencies, get a Whisper model, and start the tray app.</p></div></li>
           <li class="flex gap-4 py-5"><span aria-hidden="true" class="mt-1 grid size-9 shrink-0 place-items-center rounded-xl bg-[#252b41] text-[#b8c6ff]"><svg aria-hidden="true" class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M6 9h1m3 0h1m3 0h1m3 0h1M6 12h1m3 0h1m3 0h1m3 0h1m-11 3h8"/></svg></span><div><h3 class="text-lg font-bold">Hold Ctrl + Shift and speak</h3><p class="mt-1 leading-6 text-[#b4b4bd]">Click where you want to type. Hold both keys until the widget appears, then start speaking.</p></div></li>
           <li class="flex gap-4 pt-5"><span aria-hidden="true" class="mt-1 grid size-9 shrink-0 place-items-center rounded-xl bg-[#252b41] text-[#b8c6ff]"><svg aria-hidden="true" class="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v6a3 3 0 0 1-3 3H4m5-5-5 5 5 5"/></svg></span><div><h3 class="text-lg font-bold">Release to insert your text</h3><p class="mt-1 leading-6 text-[#b4b4bd]">Your PC transcribes the audio and inserts the text at the cursor.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="get-started" aria-labelledby="setup-heading" class="mx-auto max-w-[1240px] scroll-mt-6 px-5 pt-16 sm:px-8 lg:pt-24">
+      <div class="rounded-[2rem] border border-[#34394b] bg-[#1a1c25] p-5 sm:p-9">
+        <h2 id="setup-heading" class="text-3xl font-bold tracking-[-0.05em] sm:text-5xl">Run Bolo Bhai on Windows</h2>
+        <p class="mt-4 max-w-2xl leading-7 text-[#c5c5cd]">You’ll need 64-bit Windows, Git, Python 3.12, and a microphone. Local dictation works without an OpenAI API key.</p>
+        <ol class="mt-6 grid min-w-0 gap-6">
+          <li class="min-w-0">
+            <h3 class="text-lg font-bold text-[#b8c6ff]">1. Fork the repository</h3>
+            <p class="mt-1 leading-7 text-[#c5c5cd]">Sign in to GitHub, open the <a href="https://github.com/AlexStiffler/bolo-bhai/fork" class="font-semibold text-[#b8c6ff] underline underline-offset-4">fork page</a>, select your account as the owner, and click <strong>Create fork</strong>.</p>
+          </li>
+          <li class="min-w-0">
+            <h3 class="text-lg font-bold text-[#b8c6ff]">2. Clone your copy</h3>
+            <p class="mt-1 leading-7 text-[#c5c5cd]">Open PowerShell. Replace <code>YOUR-GITHUB-USERNAME</code> with your account name and run these commands.</p>
+            <pre tabindex="0" class="mt-3 overflow-x-auto rounded-xl border border-[#34394b] bg-[#111114] p-4 text-sm leading-7 text-[#ededf1]"><code>git clone https://github.com/YOUR-GITHUB-USERNAME/bolo-bhai.git
+cd bolo-bhai</code></pre>
+          </li>
+          <li class="min-w-0">
+            <h3 class="text-lg font-bold text-[#b8c6ff]">3. Install and launch</h3>
+            <p class="mt-1 leading-7 text-[#c5c5cd]">Install the dependencies, download the Whisper model once, then start the app.</p>
+            <pre tabindex="0" class="mt-3 overflow-x-auto rounded-xl border border-[#34394b] bg-[#111114] p-4 text-sm leading-7 text-[#ededf1]"><code>.\scripts\install.ps1
+.\.venv\Scripts\python.exe -c "from huggingface_hub import snapshot_download; snapshot_download('Systran/faster-whisper-base')"
+.\scripts\launch.ps1</code></pre>
+            <p class="mt-3 leading-7 text-[#c5c5cd]">When the tray icon appears, open Notepad and click where you want to type. Hold <strong>Ctrl + Shift</strong> until the widget appears, speak, and release both keys. After setup, Whisper runs offline on your PC.</p>
+          </li>
         </ol>
       </div>
     </section>
