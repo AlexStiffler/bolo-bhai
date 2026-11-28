@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+build/
+dist/
+*.wav
+*.spec
+.ollama-local/
+managed-cleanup.json
+!scripts/BoloBhai.spec
+
+site/node_modules/
+site/.openai/.local/

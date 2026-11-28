@@ -1,0 +1,19 @@
+Bolo Bhai includes third-party software.
+
+Qt 6 and Qt for Python (PySide6 and Shiboken) are distributed here under the
+GNU Lesser General Public License, version 3, using replaceable shared libraries
+under _internal. The LGPL and GPL texts are included in this folder. The Qt
+libraries are unmodified. You may replace their shared libraries with compatible
+builds and reverse-engineer the application to debug such modifications.
+
+Corresponding upstream source:
+  Qt: https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/
+  Qt for Python: https://code.qt.io/cgit/pyside/pyside-setup.git/?h=v6.12.0
+  Qt license and dependency notices: https://doc.qt.io/qtforpython-6/licenses.html
+
+The bundled Faster-Whisper base model is a CTranslate2 conversion of OpenAI
+Whisper base. See _internal/assets/LICENSE-Whisper.txt for the MIT license,
+and https://huggingface.co/Systran/faster-whisper-base for the source model.
+Roboto is distributed under the SIL Open Font License. Its license is at
+_internal/assets/fonts/OFL-Roboto.txt. Bundled Python dependency license
+notices are in their respective _internal/*.dist-info directories.

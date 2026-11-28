@@ -1,0 +1,20 @@
+BOLOBHAI — PORTABLE WINDOWS EDITION
+
+1. Extract the entire ZIP to a folder on your PC.
+2. Open the extracted Bolo Bhai folder and double-click BoloBhai.exe.
+3. Open a blank Notepad document. Hold Ctrl + NumPad Minus, speak, and release.
+   You can also hold Ctrl + Shift alone until the widget appears, then speak and release.
+
+Bolo Bhai runs in the system tray near the clock. Click the up arrow if Windows
+hides the Bolo Bhai icon. To close the app, right-click that icon and choose Exit.
+
+This test build includes local Whisper base and basic text formatting.
+It needs a 64-bit Windows PC and a microphone. Python, a GPU, Ollama, and a
+key are unnecessary. It can run without internet. Windows 11 was used for
+verification. Performance depends on the machine and the audio.
+
+Keep the entire folder together, including _internal and BoloBhaiWorker.exe.
+Open BoloBhai.exe, not BoloBhaiWorker.exe. Nothing is installed system-wide.
+The executable is unsigned, so Windows may show a publisher prompt.
+
+Third-party notices are in licenses and _internal.
