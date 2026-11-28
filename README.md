@@ -2,6 +2,8 @@
 
 Bolo Bhai runs in the Windows tray and transcribes dictation with Faster-Whisper locally on a CPU or compatible NVIDIA GPU.
 
+[Bolo Bhai website](https://alexstiffler.github.io/bolo-bhai/)
+
 ## Set up and run
 
 Use 64-bit Python 3.12 on Windows with a microphone. Clone the repository or extract the source ZIP, then run these commands in PowerShell from the project folder. The model download needs internet once. Skip it if the multilingual `base` model is already cached.
@@ -56,16 +58,10 @@ In **Open dashboard → Writing**, choose **Professional**, set **Polishing prov
 
 ## Tray-only use and managed distribution
 
-Normal launches show the tray icon and the small dictation widget. On an unmanaged owner installation, launch with the --dashboard argument to open setup. The owner PC uses its saved Windows credential in OpenAI mode.
+Normal launches show the tray icon and the small dictation widget. On an unmanaged installation, launch with the `--dashboard` argument to open setup.
 
 A distributed installation can use owner-managed cleanup by placing an ignored managed-cleanup.json beside the app with endpoint set to the HTTPS /cleanup URL and access_token set to a unique random alphanumeric token of at least 32 characters. This token authorizes that installation only. Keep the OpenAI key in the relay host's secret store. Do not include it in the app, installer, or managed config.
 
 Run the relay with python -m server.cleanup_relay on the host, behind an HTTPS reverse proxy to 127.0.0.1:8766. Set FLOW_AI_RELAY_TOKEN_HASHES to the whitespace-separated SHA-256 hex digests of authorized installation tokens. Inject OPENAI_API_KEY through the host secret manager. On an owner-operated Windows host, the relay can instead read the saved Windows credential for the account running it. Configure persistent abuse and budget controls on the host before a public rollout. The relay is not deployed by the app.
 
 **Ctrl + Shift** also starts push-to-talk when held by itself for about a quarter of a second. Release both keys to finish. A third key cancels the modifier-only gesture so other Ctrl+Shift shortcuts can still work.
-
-## Portable Windows test release
-
-Send BoloBhai-Portable-x64.exe to testers. On first launch it unpacks an included copy into the user's LocalAppData folder and starts the tray app. It starts faster on subsequent runs. An extracted copy of BoloBhai-Windows-x64.zip provides the same app if a file-transfer service blocks EXE attachments. The recipient can open BoloBhai.exe in that folder. Leave the entire extracted folder together.
-
-The build defaults to CPU, bundled Whisper base and the built-in formatter. It contains no owner profile, OpenAI credential or relay token. Python, Ollama, internet, and a separate model install are unnecessary for the recipient. Use 64-bit Windows with a microphone. The binaries are unsigned. To build locally, install PyInstaller in the development environment and run scripts/build.ps1 with the cached Whisper base model or pass -ModelPath.
