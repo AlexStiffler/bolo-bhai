@@ -4,7 +4,7 @@ const sample = document.querySelector("#sample");
 const dot = document.querySelector("#demo-dot");
 const kind = document.querySelector("#sample-kind");
 const examples = [
-  ["Hinglish · Team chat", "Hey, would you mind sending the API report by EOD?\nJab tak hum output review nahi kar lete, let’s put the slide deck on hold."],
+  ["Hinglish · Team chat", "Hey - API report EOD tak bhej do.\nPlease keep deck on hold until Output review is completed."],
   ["Hinglish · Quick note", "Welcome screen thodi shorter rakhte hain, with one clear next step."],
   ["Hinglish · Email", "Hi Jyoti, feedback ke liye thanks! Revised draft kal bhej dunga."],
 ];
