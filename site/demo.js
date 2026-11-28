@@ -4,11 +4,35 @@ const sample = document.querySelector("#sample");
 const dot = document.querySelector("#demo-dot");
 const kind = document.querySelector("#sample-kind");
 const examples = [
-  ["English · Team chat", "Would you mind sending the API report by EOD?"],
+  ["Hinglish · Team chat", "Hey, would you mind sending the API report by EOD? Jab tak hum output review nahi kar lete, let’s put the slide deck on hold."],
   ["English · Quick note", "Try a shorter welcome screen with one clear next step."],
   ["English · Email", "Hi Jyoti, thanks for the feedback. I’ll send the revised draft tomorrow."],
 ];
 let nextExample = 0;
+
+const preview = document.querySelector("#preview");
+const tilt = document.querySelector("#demo-tilt");
+const motion = window.matchMedia("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+
+function resetTilt() {
+  for (const property of ["--demo-x", "--demo-y", "--demo-pitch", "--demo-yaw"]) {
+    tilt.style.removeProperty(property);
+  }
+}
+
+preview.addEventListener("pointermove", (event) => {
+  if (!motion.matches || event.pointerType !== "mouse") return;
+
+  const bounds = preview.getBoundingClientRect();
+  const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+  const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+  tilt.style.setProperty("--demo-x", `${x * 26}px`);
+  tilt.style.setProperty("--demo-y", `${y * 18}px`);
+  tilt.style.setProperty("--demo-pitch", `${y * -14}deg`);
+  tilt.style.setProperty("--demo-yaw", `${x * 20}deg`);
+});
+preview.addEventListener("pointerleave", resetTilt);
+motion.addEventListener("change", resetTilt);
 
 trigger.addEventListener("click", () => {
   trigger.disabled = true;

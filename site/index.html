@@ -27,9 +27,9 @@
     <section class="relative isolate overflow-hidden px-5 pb-16 pt-16 sm:px-8 lg:pb-24 lg:pt-24">
       <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 -top-16 -z-10 h-[620px] bg-[radial-gradient(ellipse_at_50%_0%,#252b45_0%,transparent_67%)]"></div>
       <div class="mx-auto max-w-4xl text-center">
-        <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#3b3b41] bg-[#111114] px-3 py-1.5 text-sm font-semibold text-[#d1d1d7]"><svg aria-hidden="true" class="size-4 shrink-0 text-[#a5b8ff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg> AI-powered voice typing for Windows</p>
+        <p class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#3b3b41] bg-[#111114] px-3 py-1.5 text-sm font-semibold text-[#d1d1d7]"><svg aria-hidden="true" class="size-4 shrink-0 text-[#a5b8ff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></svg> AI voice typing for English &amp; Hinglish</p>
         <h1 class="text-[clamp(4rem,11vw,9rem)] font-semibold leading-[0.9] tracking-[-0.085em] text-[#fafafa]">Just <span class="text-[#b8c6ff]">say it.</span></h1>
-        <p class="mx-auto mt-7 max-w-[565px] text-lg leading-8 text-[#c5c5cd] sm:text-xl">Skip the typing. Speak naturally and Bolo Bhai turns your voice into text wherever you’re writing, from your browser to your desktop apps.</p>
+        <p class="mx-auto mt-7 max-w-[565px] text-lg leading-8 text-[#c5c5cd] sm:text-xl">Skip the typing. Switch between Hindi and English as you speak. Bolo Bhai turns your Hinglish into text in the Windows app you’re writing in.</p>
         <div class="mt-8">
           <a href="https://github.com/AlexStiffler/bolo-bhai/fork" class="inline-flex min-h-14 items-center gap-3 rounded-full bg-[#b8c6ff] px-6 py-3.5 text-base font-bold text-[#141417] shadow-[0_10px_28px_#0007] transition hover:bg-[#ccd5ff] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ededf2]"><svg aria-hidden="true" class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7m-6 6v4"/><circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/></svg>Fork on GitHub</a>
           <p class="mt-3 text-sm text-[#aaaab3]">Source code · Windows x64 · Python 3.12</p>
@@ -42,13 +42,13 @@
           <div class="absolute left-[9%] top-[17%] hidden size-[64px] rounded-full bg-[radial-gradient(circle_at_33%_24%,#e0e0e4,#74747b_30%,#29292e_65%,#0f0f11_84%)] shadow-[8px_22px_36px_#000b] sm:block"></div>
           <div class="absolute bottom-[15%] right-[10%] hidden size-[45px] rotate-[-17deg] rounded-[14px] border border-white/20 bg-[linear-gradient(152deg,#55555b,#212126_58%,#0b0b0c)] shadow-[8px_14px_0_#080809,10px_23px_32px_#000b] sm:block"></div>
         </div>
-        <div class="relative w-full max-w-[445px] perspective-[900px]">
+        <div id="demo-tilt" class="relative w-full max-w-[505px] perspective-[900px] motion-safe:[transform:translate3d(var(--demo-x,0px),var(--demo-y,0px),0)_rotateX(var(--demo-pitch,0deg))_rotateY(var(--demo-yaw,0deg))] motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out">
           <div class="rounded-[1.35rem] border border-[#4a4a51] bg-[linear-gradient(160deg,#2a2a2e,#17171a_66%)] p-5 shadow-[0_8px_0_#0d0d0f,0_9px_0_#434349,0_26px_42px_#000a,inset_0_1px_0_#ffffff14] sm:rotate-x-[11deg] sm:rotate-y-[-14deg] sm:rotate-z-[-5deg] sm:p-7">
             <div class="flex items-center justify-between gap-3 border-b border-[#424248] pb-3 text-xs font-semibold text-[#c1c1c8]">
-              <span id="sample-kind">English · Team chat</span>
+              <span id="sample-kind">Hinglish · Team chat</span>
               <svg aria-hidden="true" class="size-4 text-[#a5b8ff]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg>
             </div>
-            <div class="min-h-[84px] py-4 text-lg font-semibold leading-7 text-[#f5f5f6] sm:min-h-[105px] sm:text-xl sm:leading-8" id="sample" aria-live="polite">Would you mind sending the API report by EOD?</div>
+            <div class="min-h-[84px] py-4 text-lg font-semibold leading-7 text-[#f5f5f6] sm:min-h-[105px] sm:text-xl sm:leading-8" id="sample" aria-live="polite">Hey, would you mind sending the API report by EOD? Jab tak hum output review nahi kar lete, let’s put the slide deck on hold.</div>
             <div aria-hidden="true" class="h-1.5 w-[42%] rounded-full bg-[#414148]"></div>
           </div>
         </div>
@@ -106,7 +106,7 @@ cd bolo-bhai</code></pre>
         <article class="flex flex-col rounded-[1.6rem] border border-[#34394b] bg-[#1a1c25] p-6 sm:p-7">
           <h3 class="text-xl font-bold text-[#ededf1]">The quick reply</h3>
           <p class="mt-2 text-sm leading-6 text-[#b4b4bd]">Get a team chat out between meetings.</p>
-          <p class="mt-6 flex-1 rounded-2xl bg-[#111114] p-4 text-base font-semibold leading-6">“Would you mind sending the API report by EOD?”</p>
+          <p class="mt-6 flex-1 rounded-2xl bg-[#111114] p-4 text-base font-semibold leading-6">“Hey, would you mind sending the API report by EOD? Jab tak hum output review nahi kar lete, let’s put the slide deck on hold.”</p>
         </article>
         <article class="flex flex-col rounded-[1.6rem] border border-[#34394b] bg-[#1a1c25] p-6 sm:p-7">
           <h3 class="text-xl font-bold text-[#ededf1]">The thought you’ll forget</h3>
