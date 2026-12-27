@@ -1,0 +1,18 @@
+name: Sync to akhilsharma.co
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: portfolio-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    uses: AlexStiffler/akhilsharma.co/.github/workflows/sync.yml@main
+    secrets:
+      PORTFOLIO_DEPLOY_KEY: ${{ secrets.PORTFOLIO_DEPLOY_KEY }}
