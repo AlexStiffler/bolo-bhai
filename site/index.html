@@ -9,6 +9,12 @@
   <link rel="icon" href="./bolo-bhai-icon.png" type="image/png">
   <link rel="stylesheet" href="./tailwind.css">
   <script src="./demo.js" defer></script>
+<style>
+footer a.pizza-link,footer a.pizza-link:hover{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:0 15px;border-radius:10px;background:#ded6ff;color:#18181b;font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;text-decoration:none;transition:filter .15s}
+footer a.pizza-link:hover{filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+footer a.pizza-link:focus-visible{outline:2px solid #ded6ff;outline-offset:3px}
+body footer{flex-wrap:wrap;height:auto;min-height:80px;gap:14px;padding-block:18px}
+</style>
 </head>
 <body class="bg-[#101012] font-sans text-[#f4f4f5] antialiased scheme-dark selection:bg-[#e7e7eb] selection:text-[#101012]">
   <header class="mx-auto flex max-w-[1240px] items-center justify-between gap-4 border-b border-[#303036] px-5 py-5 sm:px-8">
@@ -138,6 +144,6 @@ cd bolo-bhai</code></pre>
   <footer class="mx-auto flex max-w-[1240px] items-center justify-between border-t border-[#303036] px-5 py-6 text-sm text-[#b4b4bd] sm:px-8">
     <span class="inline-flex items-center gap-2 font-bold text-[#ededf1]"><img src="./bolo-bhai-icon.png" alt="" width="26" height="26">Bolo Bhai</span>
     <a href="https://akhilsharma.co/" class="rounded-sm font-semibold text-[#e5e5ea] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4">Built by Akhil Sharma <svg aria-hidden="true" class="inline-block size-4 align-[-0.15em]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M9 6h9v9"/></svg></a>
-  </footer>
+  <a class="pizza-link" href="https://buymeacoffee.com/alexawesome" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 6Q12 0 21 6L12 22Z M5 9Q12 4 19 9"/><circle cx="10" cy="11" r="1"/><circle cx="14" cy="13" r="1"/></svg>Buy me a pizza <span aria-hidden="true">↗</span></a></footer>
 </body>
 </html>
